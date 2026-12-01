@@ -38,7 +38,7 @@
         owner = "serephus";
         name = "typost";
         description = "A Typst-powered static site generator.";
-        homepage = "https://github.com/serephus/typost";
+        homepage = "https://typost.sereph.us";
         topics = [
           "typst"
           "static-site-generator"
