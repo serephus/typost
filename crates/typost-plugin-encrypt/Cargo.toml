@@ -8,7 +8,7 @@ license.workspace = true
 repository.workspace = true
 
 [dependencies]
-typost-core = { path = "../typost-core" }
+typost-core = { version = "0.1.0", path = "../typost-core" }
 anyhow.workspace = true
 aes-gcm = "0.11"
 pbkdf2 = { version = "0.13", features = ["sha2"] }
