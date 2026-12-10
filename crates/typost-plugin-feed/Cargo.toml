@@ -8,6 +8,6 @@ license.workspace = true
 repository.workspace = true
 
 [dependencies]
-typost-core = { path = "../typost-core" }
+typost-core = { version = "0.1.0", path = "../typost-core" }
 anyhow.workspace = true
 serde.workspace = true
