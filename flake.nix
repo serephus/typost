@@ -125,9 +125,18 @@
           ];
         };
 
-        cargoNix = crate2nix.tools.${system}.appliedCargoNix {
+        rustBuild = pkgs.rust-bin.stable.latest.minimal;
+
+        cargoNix = pkgs.callPackage (crate2nix.tools.${system}.generatedCargoNix {
           name = "typost";
           src = ./.;
+        }) {
+          buildRustCrateForPkgs =
+            pkgs':
+            pkgs'.buildRustCrate.override {
+              rustc = rustBuild;
+              cargo = rustBuild;
+            };
         };
 
         # crate2nix builds the workspace crate-by-crate; the binary is `typost`.
